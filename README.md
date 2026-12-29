@@ -47,3 +47,22 @@ Nach Abschluss der externen Inferenz sollen die generierten Resultate (predictio
 
 Der Evaluationsabschnitt wertet die Ergebnisse der Inferenz aus. 
 
+---
+
+## Daten und Quelle
+
+Die Bilddaten im Ordner `data_aneurisk` stammen aus dem öffentlichen AneuRisk-Datensatz und liegen hier im
+NIfTI-Format vor. Der Ordner `predictions` enthält die Vorhersagen des nnU-Net-Modells.
+
+- Quelle: Aneurisk-Team, [AneuriskWeb](http://ecm2.mathcs.emory.edu/aneuriskweb/index), Emory University
+- Lizenz der Bilddaten: [CC BY-NC 3.0](https://creativecommons.org/licenses/by-nc/3.0/), nur für nicht kommerzielle Nutzung
+
+## Nicht veröffentlichte Daten
+
+Die Pipeline wurde zusätzlich mit anderen klinischen Datensätzen getestet, der nicht öffentlich ist. Aus
+Datenschutzgründen sind diese Bilder und Einzelergebnisse nicht enthalten.
+
+## Hintergrund
+
+Projektarbeit im Bachelorstudium Applied Digital Life Sciences an der ZHAW (2025).
+
